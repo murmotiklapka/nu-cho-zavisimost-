@@ -1,0 +1,25 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 30px; /* Размер основного шрифта в <p></p>  */
+    background-color: black; /* Цвет фона страницы */
+    color: #ffffff; /* Цвет основного текста */ 
+    animation: firstanimation 6s infinite;
+}
+
+h1 {
+    font-size: 50px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+
+h1:hover {
+    animation: firstanimation 6s infinite; 
+}
+    
+
+@keyframes firstanimation {
+    0% {color: white;}
+    25% {color: blue;}
+    50% {color: red;}
+    75% {color: green;}
+    100% {color: white;}
+} 
